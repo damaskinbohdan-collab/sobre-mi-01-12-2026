@@ -1,0 +1,58 @@
+#imagen-con-txt{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 228px;
+    height: 228px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    padding: 15px;
+}
+.yo{
+    display: flex;
+    justify-content: center;
+    left: 0;
+    right: 0;
+    justify-content: center;
+}
+
+.nombre{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 30px;
+    left: 50px;
+    font-weight: 800;
+    font-size: larger;
+}
+nav ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(156, 240, 240);
+    border: 2px solid black;
+    padding: 10px 0px 10px 0px;
+}
+body{
+    width: 100%;
+}
+#sobre-mi{
+    text-align: center;
+}
+#skills{
+    text-align: center;
+}
+#estudios{
+    text-align: center;
+}
+#experiencia{
+    text-align: center;
+}
