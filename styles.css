@@ -8,6 +8,8 @@
     overflow: hidden;
     position: relative;
     padding: 15px;
+    margin: auto;
+    
 }
 .yo{
     display: flex;
@@ -38,8 +40,8 @@ nav ul{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    background-color: rgb(156, 240, 240);
-    border: 2px solid black;
+    background-color: rgb(85, 3, 153);
+    border: 2px solid rgb(255, 255, 255);
     padding: 10px 0px 10px 0px;
 }
 body{
@@ -56,4 +58,8 @@ body{
 }
 #experiencia{
     text-align: center;
+}
+header{
+    background-color: rgb(179, 6, 179);
+    padding: 20px 0px 20px 0px;
 }
