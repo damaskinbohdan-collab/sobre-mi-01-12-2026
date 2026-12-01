@@ -45,6 +45,7 @@ nav ul{
     padding: 10px 0px 10px 0px;
 }
 body{
+    height: 100vh;
     width: 100%;
 }
 #sobre-mi{
@@ -62,4 +63,19 @@ body{
 header{
     background-color: rgb(179, 6, 179);
     padding: 20px 0px 20px 0px;
+}
+.boton-volver{
+    display: flex;
+    position: fixed;
+    justify-content: flex-end;
+}
+.boton-volver img{
+    height: 100px;
+    width: 100px;
+    padding: 30px 30px 30px 50px;
+}
+#posicion{
+    position: relative;
+    height: 100vh;
+    width: 100%;
 }
